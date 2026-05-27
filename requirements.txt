@@ -1,0 +1,20 @@
+# UI — web interface for our chatbot
+streamlit>=1.32.0
+
+# LangChain core + integrations
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# OpenAI SDK (used under the hood by langchain-openai)
+openai>=1.30.0
+
+# Vector database (local, in-memory or on disk)
+faiss-cpu>=1.8.0
+
+# PDF reading
+pypdf>=4.0.0
+
+# Load API keys from .env file
+python-dotenv>=1.0.0
